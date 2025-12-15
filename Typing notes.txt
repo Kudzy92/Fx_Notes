@@ -1,0 +1,17 @@
+General info
+-buy STOPS lie below the strong HIGH
+-sell STOPS lie above the strong LOW
+-look for point of interest (POI) BELOW strong HIGH
+-look for point of interest (POI) ABOVE strong LOW
+-liquidity lies below/above swing points
+
+Strong HIGH
+-is HIGH above the liquidity
+
+
+Strong LOW
+-is LOW below the liquidity
+
+
+Order block
+-price level used to push the market price up/down
